@@ -1179,7 +1179,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
   function drawTrack(){
     if (trackLine) map.removeLayer(trackLine);
     const latlngs = points.map(p => [p.lat, p.lon]);
-    trackLine = L.polyline(latlngs, { color: '#2F5233', weight: 4, opacity: 0.85 }).addTo(map);
+    trackLine = L.polyline(latlngs, { color: '#D7263D', weight: 4, opacity: 0.85 }).addTo(map);
     map.fitBounds(trackLine.getBounds(), { padding: [24, 24] });
   }
 
